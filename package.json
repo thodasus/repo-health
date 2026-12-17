@@ -1,0 +1,14 @@
+{
+  "name": "repo-health",
+  "version": "1.0.0",
+  "description": "Audit a list of GitHub repositories for staleness, archived status, renames and missing licences.",
+  "type": "module",
+  "bin": { "repo-health": "bin/repo-health.js" },
+  "engines": { "node": ">=20.0.0" },
+  "scripts": {
+    "test": "node --test test/",
+    "check": "node bin/repo-health.js README.md --stale-days 365"
+  },
+  "keywords": ["github", "maintenance", "audit", "security", "cli"],
+  "license": "MIT"
+}
